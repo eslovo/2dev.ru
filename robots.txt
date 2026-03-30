@@ -1,0 +1,10 @@
+User-agent: Yandex
+Disallow: /*.php
+Disallow: */tpl/
+
+User-Agent: *
+Disallow: /*.php
+Disallow: */tpl/
+
+Sitemap: http://2dev.ru/sitemap.xml
+Host: 2dev.ru

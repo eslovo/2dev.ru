@@ -1,0 +1,38 @@
+/* Smallest devices <768px */
+.work-frame img{max-width:100%;
+  //color:red;
+}
+
+/* Small devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+.work-frame img{max-width:100%;
+  //color:magenta;
+  }
+}
+
+/* Medium devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+.work-frame img{max-width:100%;
+  //color:green;
+  }
+}
+
+/* Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) { 
+.work-frame img{max-width:100%;
+  //color:blue;
+  }
+}
+
+/* MY STUFF */
+@media (min-width: 1366px) {
+.work-frame img{max-width:100%; 
+  //color:white;
+  }
+}
+/* MY STUFF */
+@media (min-width: 1600px) {
+.work-frame img{max-width:100%; 
+  //color:white;
+  }
+}

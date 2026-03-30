@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Веб-Дизайн Студия 2DEV.RU</title>
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/jquery.fancybox.3.0.4.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/prefixfree.min.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+</head>
+
+<body>
+
+
+
+<header>
+  <nav class="navbar navbar-default navbar-fixed-top" role="navigation">
+    <div class="container">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#collapse">
+          <span class="sr-only">Навигация</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="#featured"><h1>2DEV.RU <span class="subhead">Веб-Дизайн Студия</span></h1></a>
+      </div><!-- navbar-header -->
+      <div class="collapse navbar-collapse" id="collapse">
+        <ul class="nav navbar-nav navbar-right">
+          <li class="active"><a href="#featured">⅀</a></li>
+          <li><a href="#mission">Дело</a></li>
+          <li><a href="#prices">Цены</a></li>
+          <li><a href="#workBlackLine">Работы</a></li>
+          <li><a href="#contact">Контакты</a></li>
+          <li>&nbsp;&nbsp;</li>
+          <li>
+            <!-- <a class="btn btn-lg btn-info btn-block" data-toggle="modal" data-target="#orderForm">Заказать!</a> -->
+            <a class="btn btn-lg btn-info btn-block" id="orderFormFrame" data-fancybox-type="iframe" href="order.form.html">Заказать!</a>
+          </li>
+        </ul>        
+      </div><!-- collapse navbar-collapse -->
+    </div><!-- container -->
+  </nav>
+
+  <div class="carousel fade" data-ride="carousel" id="featured">
+
+    <ol class="carousel-indicators">
+    </ol>
+
+    <div class="carousel-inner fullheight">
+      <div class="item"><img src="img/stripe_1x700.jpg" alt="Banner">
+      <div class="headline">
+            <div class="container">
+                <h1>SEO Проектирование</h1>
+                <h2>С первого шага до последнего гарантирует ТОП 5</h2>
+            </div>
+        </div>
+      </div>   
+      <div class="item"><img src="img/stripe_2x700.jpg" alt="Banner">
+      <div class="headline">
+          <div class="container">
+              <h1>Индивидуальный Дизайн</h1>
+              <h2>Тесное взаимодействие с Клиентом <br/>Вы получите именно то что Вы хотели</h2>
+          </div>
+      </div>
+      </div>  
+      <div class="item"><img src="img/stripe_3x700.jpg" alt="Banner">
+      <div class="headline">
+          <div class="container">
+              <h1>Создание Сайта</h1>
+              <h2>Оперативно и качественно.<br/>Надежные технологические решения.</h2>
+          </div>
+      </div>
+      </div>  
+      <div class="item"><img src="img/stripe_4x700.jpg" alt="Banner">
+      <div class="headline">
+          <div class="container">
+              <h1>Тех. Поддержка</h1>
+              <h2>Сопровождение клиентов после завершения работ.</h2>
+          </div>
+      </div>
+      </div>    
+
+      <a class="left carousel-control" href="#featured" role="button" data-slide="prev">
+        <!-- <span class="glyphicon glyphicon-chevron-left"></span> -->
+        <img id="left-arrow" style="" src="img/icons/arrow-left-icon-300.png" />
+      </a>
+      <a class="right carousel-control" href="#featured" role="button" data-slide="next">
+        <!-- <span class="glyphicon glyphicon-chevron-right"></span> -->
+        <img id="left-arrow" src="img/icons/arrow-right-icon-300.png" />
+      </a>
+    </div><!-- carousel-inner -->
+  </div><!-- featured carousel -->
+</header>
+
+<div class="main">
+
+  <div class="page" id="mission">
+    <div class="content container">
+      <h2>Создание Сайтов (Full Stack)</h2>      
+      <div class="row">
+        <p class="col-md-5 col-md-offset-1">Мы выполняем полный цикл (Full Stack) разработки веб-сайтов. Проектирование, прототипирование, дизайн, разработка и продвижение. SEO-ориентированность с самого первого шага и до последнего гарантирует высокие рабочие показатели ресурса.</p>
+        <p class="col-md-5">Комплексный подход и приятные плюшки включены. Результат всегда больше чем задумывалось. Решение задачи поднятия продаж, увеличения траста и лояльности клиентов, видимости и респектабельности бренда/компании - гарантировано!</p>
+      </div><!-- row -->
+    </div><!-- content container -->
+  </div><!-- mission page -->
+
+<section id="prices">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <h2 class="section-heading">Цены</h2>
+                <h3 class="section-subheading text-muted">Для всех вариантов можно выбрать Бесплатный или Премиальный шаблон из Каталога<br/>либо заказать разработку Индивидуального Дизайн и Шаблона</h3>
+
+                <div class="row">
+                    <div class="col-lg-7 col-md-7 col-sm-8 col-xs-8 text-right">Простой Шаблон из Каталога</div><div class="col-lg-5 col-md-5 col-sm-4 col-xs-4 text-left">бесплатно</div>
+                    <div class="col-lg-7 col-md-7 col-sm-8 col-xs-8 text-right">Премиальный Шаблон из Каталога</div><div class="col-lg-5 col-md-5 col-sm-4 col-xs-4 text-left">от 2000 до 5000 ₽</div>
+                    <div class="col-lg-7 col-md-7 col-sm-8 col-xs-8 text-right">Разработка Индивидуального Дизайна</div><div class="col-lg-5 col-md-5 col-sm-4 col-xs-4 text-left">от 20000 ₽</div>
+                </div>
+                            
+                <div class="clearfix">&nbsp;</div>
+                <div class="clearfix">&nbsp;</div>
+                <div class="clearfix">&nbsp;</div>
+
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-12">
+                <ul class="timeline">                        
+                    <li>
+                        <div class="timeline-image">
+                            <div class="letter">а</div>
+                        </div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>Одностраничный Лендинг</h4>
+                                <h4 class="subheading">от 2900 ₽</h4>
+                            </div>
+                            <div class="clearfix">&nbsp;</div>
+                            <div class="timeline-body">
+                              <ul class="custom-bullet-right">
+                                <li>Простая система управления (CMS) + обучение</li>
+                                <li>Форма обратной связи и схема проезда</li>
+                                <li>Домен в зоне .RU или .РФ (на 1 год)</li>
+                                <li>Хостинг и почта на Вашем сайте (на 3 мес.)</li>
+                                <li>Подробная статистика посещений: Яндекс.Метрика</li>
+                                <li>Регистрация в поисковиках: Яндекс, Рамблер и Google</li>
+                              </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image">
+                            <div class="letter">б</div>
+                        </div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>Адаптивный многостраничный Сайт/Лендинг</h4>
+                                <h4 class="subheading">от 9900 ₽</h4>
+                            </div>
+                            <div class="clearfix">&nbsp;</div>
+                            <div class="timeline-body">
+                              <ul class="custom-bullet-left"> 
+                                <li><strong>Неограниченное количество страниц сайта</strong></li>
+                                <li>Удобная система управления (CMS) + обучение</li>
+                                <li>Возможность подключения дополнительных модулей</li>
+                                <li>100% готовность к продвижению (SEO)</li>
+                                <li>Наполнение сайта до 10 страниц и 10 изображений</li>
+                                <li>Домен в зоне .RU или .РФ (на 1 год)</li>
+                                <li>Хостинг и почта на Вашем сайте (на 3 мес.)</li>
+                                <li>Подробная статистика посещений: Яндекс.Метрика</li>
+                                <li>Регистрация в поисковиках: Яндекс, Рамблер и Google</li>
+                                <li>Гарантия 1 год  и техническая поддержка (3 мес.)</li>
+                              </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li>                            
+                        <div class="timeline-image">
+                            <div class="letter">в</div>
+                        </div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>Интернет-Магазин</h4>
+                                <h4 class="subheading">от 14900 ₽</h4>
+                            </div>
+                            <div class="clearfix">&nbsp;</div>
+                            <div class="timeline-body">
+                                <h5>Базовые возможности</h5>
+                                  <ul class="custom-bullet-right">
+                                    <li><strong>Неограниченное количество страниц сайта</strong></li>
+                                    <li>Удобная система управления (CMS) + обучение</li>
+                                    <li>Возможность подключения дополнительных модулей</li>
+                                    <li>Наполнение сайта до 10 страниц и 10 изображений</li>
+                                    <li>Форма обратной связи и схема проезда</li>
+                                    <li>Домен в зоне .RU или .РФ (на 1 год)</li>
+                                    <li>Хостинг и почта на Вашем сайте (на 3 мес.)</li>
+                                    <li>Подробная статистика посещений: Яндекс.Метрика</li>
+                                    <li>Регистрация в поисковиках: Яндекс, Рамблер и Google</li>
+                                    <li>Гарантия 1 год  и техническая поддержка (3 мес.)</li>
+                                  </ul>
+                                <div class="clearfix">&nbsp;</div>
+                                <h5>Дополнительные модули</h5>
+                                  <ul class="custom-bullet-left">
+                                    <li><strong>Каталог товаров </strong>(неограниченное количество)</li>
+                                    <li><strong>Категории и подкатегории товаров</strong></li>
+                                    <li><strong>Галерея изображений для каждого товара</strong></li>
+                                    <li><strong>Автоматическое уменьшение изображений для товаров</strong></li>
+                                    <li><strong>Новинки, бестселлеры и спецпредложения</strong></li>
+                                    <li><strong>Скидки на товары</strong></li>
+                                    <li><strong>Быстрая покупка без регистрации</strong></li>
+                                    <li><strong>Корзина заказов и процедура оформления заказа</strong></li>
+                                    <li><strong>Новости магазина</strong></li>
+                                    <li><strong>Поиск по сайту</strong></li>
+                                    <li><strong>Выгрузка в Яндекс.Маркет</strong> (+ 3000 руб.)</li>
+                                  </ul>
+                            </div>
+                            
+                        </div>
+                    </li>
+
+                    <li class="timeline-inverted">
+                        <div class="timeline-image">
+                            <h4>Выбор
+                                <br>за
+                                <br>Вами!</h4>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+  <!-- <div class="page" id="services">
+    <div class="content container">
+      <h2>Услуги</h2>
+      <div class="row">
+        <article class="service col-md-4 col-sm-6 col-xs-12">
+          <img class="icon" src="img/seo/s10.png" alt="Icon">
+          <h3>SEO Проектирование</h3>
+          <p>Разработка структуры сайта на основе Семантического Ядра.</p>
+        </article>
+  
+        <article class="service col-md-4 col-sm-6 col-xs-12">
+          <img class="icon" src="img/seo/s1.jpg" alt="Icon">
+          <h3>Дизайн</h3>
+          <p>Тесное взаимодействие гарантирует что Вы получите именно то что хотите.</p>
+        </article>
+  
+        <article class="service col-md-4 col-sm-6 col-xs-12">
+          <img class="icon" src="img/seo/s36.png" alt="Icon">
+          <h3>Разработка</h3>
+          <p>UNIT- тестирование на всех этапах вплоть до развертывания.</p>
+          <p>Поэтапная разработка и развертывание на тестовом и рабочем серверах.</p>
+        </article>
+      </div>row   
+  
+  
+      <div class="row">
+  
+        <article class="service col-md-4 col-sm-6 col-xs-12">
+          <img class="icon" src="img/seo/s13.png" alt="Icon">
+          <h3>SEO Продвижение</h3>
+          <p>Увеличение потока целевой аудитории с Поиска.</p>
+        </article>
+  
+        <article class="service col-md-4 col-sm-6 col-xs-12">
+          <img class="icon" src="img/seo/s7.png" alt="Icon">
+          <h3>Контекстная реклама</h3>
+          <p>Эффективный и мощный инструмент немедленного привлечения целевой аудитории.</p>
+        </article>
+  
+        <article class="service col-md-4 col-sm-6 col-xs-12">
+          <img class="icon" src="img/seo/s8.png" alt="Icon">
+          <h3>Тех. поддержка</h3>
+          <p>Гарантия 100% аптайма серверов. Обучение персонала заказчика.</p>
+        </article>   
+      </div>row   
+  
+    </div>content container
+  </div>services page -->
+
+
+<!-- <style type="text/css">
+
+
+  #work div.project_list_container {
+    float: left;
+    margin: 14px;
+    width: 300px;
+    height: 595px;
+    padding: 5px;
+    border:2px solid #000;
+}
+
+#work div.project_list_container a {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    background-color: #000;
+    border-bottom: 10px solid #000;
+    color: #FFF;
+}
+
+#work div.project_list_container a:hover {
+    
+    background-color: #666;
+    border-bottom: 10px solid red;
+}
+.thumb_hover_container{display: none;}
+#work div.project_list_container a:hover .thumb_container{display: none;}
+#work div.project_list_container a:hover .thumb_hover_container{display: block;}
+
+#work div.project_list_container .image {
+    position: relative;
+    width: 100%;
+    background-color: #FFF;
+    line-height: 0;
+}
+
+#work div.project_list_container .image .thumb_container {
+    z-index: 20;
+    display: block;
+    width: 100%;
+}
+#work div.project_list_container .image .thumb_container img, #work div.project_list_container .image .thumb_hover_container img {
+    width: 284px;
+    height: 284px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 5px;
+}
+#work div.project_list_container .text {
+    padding: 50px;
+}
+#work div.project_list_container .text h3, #work div.project_list_container .text h4 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 26px;
+    color: #FFF;
+}
+#work div.project_list_container .text p {
+    margin: 15px 0 0 0;
+    font-size: 14px;
+    line-height: 26px;
+    color: #FFF;
+}
+
+
+</style>
+
+<div class="page" id="work">
+    <div class="content container">
+      <h2>Услуги</h2>
+      <div class="row">
+
+
+        <article class="service col-md-4 col-sm-6 col-xs-12"> Start Work Block
+        <div class="project_list_container">
+            <a class="project_list_item" href="" data-fancybox-type="iframe">
+                <div class="image">
+                    <div class="thumb_container">
+                        <img class="thumb" alt="" src="img/work/300/computer-spb-1-bw.png">
+                    </div>
+                    <div class="thumb_hover_container">
+                      <img class="thumb" alt="" src="img/work/300/computer-spb-1.png">
+                    </div>
+                </div>
+                <div class="text">
+                    <h3>Проектирование</h3>
+                    <h4></h4>
+                    <p class="tags">Разработка_структуры_сайта</p>
+                </div>
+            </a>
+        </div>
+        </article> End Work Block
+        <article class="service col-md-4 col-sm-6 col-xs-12"> Start Work Block
+        <div class="project_list_container">
+            <a class="project_list_item" href="" data-fancybox-type="iframe">
+                <div class="image">
+                    <div class="thumb_container">
+                        <img class="thumb" alt="" src="img/work/300/noiz-1-bw.png">
+                    </div>
+                    <div class="thumb_hover_container">
+                      <img class="thumb" alt="" src="img/work/300/noiz-1.png">
+                    </div>
+                </div>
+                <div class="text">
+                    <h3>Проектирование</h3>
+                    <h4></h4>
+                    <p class="tags">Разработка_структуры_сайта</p>
+                </div>
+            </a>
+        </div>
+        </article> End Work Block
+        <article class="service col-md-4 col-sm-6 col-xs-12"> Start Work Block
+        <div class="project_list_container">
+            <a class="project_list_item" href="" data-fancybox-type="iframe">
+                <div class="image">
+                    <div class="thumb_container">
+                        <img class="thumb" alt="" src="img/work/300/sofit-1-bw.png">
+                    </div>
+                    <div class="thumb_hover_container">
+                      <img class="thumb" alt="" src="img/work/300/sofit-1.png">
+                    </div>
+                </div>
+                <div class="text">
+                    <h3>Проектирование</h3>
+                    <h4></h4>
+                    <p class="tags">Разработка_структуры_сайта</p>
+                </div>
+            </a>
+        </div>
+        </article> End Work Block
+        <article class="service col-md-4 col-sm-6 col-xs-12"> Start Work Block
+        <div class="project_list_container">
+            <a class="project_list_item" href="" data-fancybox-type="iframe">
+                <div class="image">
+                    <div class="thumb_container">
+                        <img class="thumb" alt="" src="img/work/300/mtlvip-1-bw.png">
+                    </div>
+                    <div class="thumb_hover_container">
+                      <img class="thumb" alt="" src="img/work/300/mtlvip-1.png">
+                    </div>
+                </div>
+                <div class="text">
+                    <h3>Проектирование</h3>
+                    <h4></h4>
+                    <p class="tags">Разработка_структуры_сайта</p>
+                </div>
+            </a>
+        </div>
+        </article> End Work Block
+        <article class="service col-md-4 col-sm-6 col-xs-12"> Start Work Block
+        <div class="project_list_container">
+            <a class="project_list_item" href="" data-fancybox-type="iframe">
+                <div class="image">
+                    <div class="thumb_container">
+                        <img class="thumb" alt="" src="img/work/300/land-mo-firm-1-bw.png">
+                    </div>
+                    <div class="thumb_hover_container">
+                      <img class="thumb" alt="" src="img/work/300/land-mo-firm-1.png">
+                    </div>
+                </div>
+                <div class="text">
+                    <h3>Проектирование</h3>
+                    <h4></h4>
+                    <p class="tags">Разработка_структуры_сайта</p>
+                </div>
+            </a>
+        </div>
+        </article> End Work Block
+        <article class="service col-md-4 col-sm-6 col-xs-12"> Start Work Block
+        <div class="project_list_container">
+            <a class="project_list_item" href="" data-fancybox-type="iframe">
+                <div class="image">
+                    <div class="thumb_container">
+                        <img class="thumb" alt="" src="img/work/300/pixelab-2-bw.png">
+                    </div>
+                    <div class="thumb_hover_container">
+                      <img class="thumb" alt="" src="img/work/300/pixelab-2.png">
+                    </div>
+                </div>
+                <div class="text">
+                    <h3>Проектирование</h3>
+                    <h4></h4>
+                    <p class="tags">Разработка_структуры_сайта</p>
+                </div>
+            </a>
+        </div>
+        </article> End Work Block
+
+        
+      </div>row   
+
+    </div>content container
+  </div>services page -->
+
+
+
+<div class="page BlackBox" id="workBlackLine">
+    <div class="content container">
+      <h2>Работы</h2>
+      <div class="row">
+
+
+        <article class="service col-md-4 col-sm-6 col-xs-12"> <!-- Start Work Block -->
+        <div class="project_list_container">
+            <a class="project_list_item" data-fancybox-type="iframe" href="http://2dev.dev/work/example/land-noiz/">
+                <div class="image">
+                    <div class="thumb_container">
+                        <img class="thumb" alt="" src="img/work/300/noiz-1-bw.png">
+                    </div>
+                    <div class="thumb_hover_container">
+                      <img class="thumb" alt="" src="img/work/300/noiz-1.png">
+                    </div>
+                </div>
+                <div class="text">
+                    <h3>Журнал NOIZ</h3>
+                    <h4></h4>
+                    <p class="tags">Новостной портал</p>
+                    <p class="tags">Верстка и программирование системы автоматического сбора и публикации данных</p>
+                </div>
+            </a>
+        </div>
+        </article> <!-- End Work Block -->
+        <article class="service col-md-4 col-sm-6 col-xs-12"> <!-- Start Work Block -->
+        <div class="project_list_container">
+            <a class="project_list_item" data-fancybox-type="iframe" href="http://2dev.dev/work/example/land-noiz/">
+                <div class="image">
+                    <div class="thumb_container">
+                        <img class="thumb" alt="" src="img/work/300/sofit-1-bw.png">
+                    </div>
+                    <div class="thumb_hover_container">
+                      <img class="thumb" alt="" src="img/work/300/sofit-1.png">
+                    </div>
+                </div>
+                <div class="text">
+                    <h3>Билетный оператор</h3>
+                    <h4></h4>
+                    <p class="tags">Дизайн, верстка и программирование (сайт, платежный шлюз, внутренняя CRM)</p>
+                </div>
+            </a>
+        </div>
+        </article> <!-- End Work Block -->
+        <article class="service col-md-4 col-sm-6 col-xs-12"> <!-- Start Work Block -->
+        <div class="project_list_container">
+            <a class="project_list_item" data-fancybox-type="iframe" href="http://2dev.dev/work/example/land-noiz/">
+                <div class="image">
+                    <div class="thumb_container">
+                        <img class="thumb" alt="" src="img/work/300/computer-spb-1-bw.png">
+                    </div>
+                    <div class="thumb_hover_container">
+                      <img class="thumb" alt="" src="img/work/300/computer-spb-1.png">
+                    </div>
+                </div>
+                <div class="text">
+                    <h3>IT Центр</h3>
+                    <h4></h4>
+                    <p class="tags">Корпоративный сайт <br/>IT-компании</p>
+                    <p class="tags">Верстка шаблона под WordPress, установка и настройка WordPress, seo-статьи</p>
+                </div>
+            </a>
+        </div>
+        </article> <!-- End Work Block -->
+        <article class="service col-md-4 col-sm-6 col-xs-12"> <!-- Start Work Block -->
+        <div class="project_list_container">
+            <a class="project_list_item" data-fancybox-type="iframe" href="http://2dev.dev/work/example/land-noiz/">
+                <div class="image">
+                    <div class="thumb_container">
+                        <img class="thumb" alt="" src="img/work/300/mtlvip-1-bw.png">
+                    </div>
+                    <div class="thumb_hover_container">
+                      <img class="thumb" alt="" src="img/work/300/mtlvip-1.png">
+                    </div>
+                </div>
+                <div class="text">
+                    <h3>Тур-фирма</h3>
+                    <h4></h4>
+                    <p class="tags">Разработка системы бронирования частных авиарейсов в Монреаль</p>
+                </div>
+            </a>
+        </div>
+        </article> <!-- End Work Block -->
+        <article class="service col-md-4 col-sm-6 col-xs-12"> <!-- Start Work Block -->
+        <div class="project_list_container">
+            <a class="project_list_item" data-fancybox-type="iframe" href="http://2dev.dev/work/example/land-noiz/">
+                <div class="image">
+                    <div class="thumb_container">
+                        <img class="thumb" alt="" src="img/work/300/land-mo-firm-1-bw.png">
+                    </div>
+                    <div class="thumb_hover_container">
+                      <img class="thumb" alt="" src="img/work/300/land-mo-firm-1.png">
+                    </div>
+                </div>
+                <div class="text">
+                    <h3>Лендинг</h3>
+                    <h4></h4>
+                    <p class="tags">Разработка дизайна шаблона, верстка и запуск "онлайн"</p>
+                </div>
+            </a>
+        </div>
+        </article> <!-- End Work Block -->
+        <article class="service col-md-4 col-sm-6 col-xs-12"> <!-- Start Work Block -->
+        <div class="project_list_container">
+            <a class="project_list_item" data-fancybox-type="iframe" href="http://2dev.dev/work/example/land-noiz/">
+                <div class="image">
+                    <div class="thumb_container">
+                        <img class="thumb" alt="" src="img/work/300/pixelab-2-bw.png">
+                    </div>
+                    <div class="thumb_hover_container">
+                      <img class="thumb" alt="" src="img/work/300/pixelab-2.png">
+                    </div>
+                </div>
+                <div class="text">
+                    <h3>Студия Ретуши и Фотообработки</h3>
+                    <h4></h4>
+                    <p class="tags">Редизайн сайта. Настройка сервиса рассылок.</p>
+                </div>
+            </a>
+        </div>
+        </article> <!-- End Work Block -->
+
+        
+      </div><!-- row -->   
+
+    </div><!-- content container -->
+  </div><!-- services page -->
+
+<section id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <h2 class="section-heading">Контакты</h2>
+                <h3 class="section-subheading text-muted">(В рабочие часы всегда лучше позвонить)</h3>
+            </div>
+
+        <div class="row">
+            <div class="col-lg-4">
+            <h2><a href="tel:+78129817135"><span class="phone">+7 (812) 981-71-35</span></a></h2>
+            <div class="clearfix">&nbsp;</div>
+            Деловой центр "Лермонтовский"<br/>
+            Лермонтовский пр., дом 7 , лит. А<br/>
+            Санкт-Петербург, 190068
+            <div class="clearfix">&nbsp;</div>
+            <a href="mailto:info.spb@2dev.ru">info.spb@2dev.ru</a>
+            <div class="clearfix">&nbsp;</div>
+            </div>
+            <div class="col-lg-8">
+
+            <p>
+                <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?sid=6INk6NtXmYLKvH9BhWoitfPfbGG0dSGK&amp;width=100%25&amp;height=400&amp;lang=ru_RU&amp;sourceType=constructor&amp;scroll=true"></script>
+            </p>
+
+
+            </div>
+        </div>
+
+        <div class="clearfix">&nbsp;</div>
+
+        <div class="row">
+            <div class="col-lg-4">
+
+            <h2><a href="tel:+74993918007"><span class="phone">+7 (499) 391-80-07</span></a></h2>
+            <div class="clearfix">&nbsp;</div>
+            Деловой центр "Славянский"<br/>
+            ул. Никольская, дом 17, стр 1<br/>
+            Москва, 109012<br/><br/>
+            <a href="mailto:info.msk@2dev.ru">info.msk@2dev.ru</a>
+            <div class="clearfix">&nbsp;</div>
+            </div>
+            <div class="col-lg-8">
+            <p>
+                <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A825528d5c7e57926ad7b896f3a4a10a432b2cec7135d388452b0c190d515f7e9&amp;width=100%25&amp;height=400&amp;lang=ru_RU&amp;scroll=true"></script>
+            </p>
+            </div>
+        </div>
+
+        <div class="clearfix">&nbsp;</div>
+
+
+        <!-- <div class="row">
+            <div class="col-lg-12">
+                <form name="sentMessage" id="contactForm" novalidate="" lpsubmitorig="true" lpsubdone="1">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <input class="form-control" id="name" required="" type="text" placeholder="Your Name *" data-validation-required-message="Please enter your name.">
+                                <p class="help-block text-danger"></p>
+                            </div>
+                            <div class="form-group">
+                                <input class="form-control" id="email" required="" type="email" placeholder="Your Email *" data-validation-required-message="Please enter your email address.">
+                                <p class="help-block text-danger"></p>
+                            </div>
+                            <div class="form-group">
+                                <input class="form-control" id="phone" required="" type="tel" placeholder="Your Phone *" data-validation-required-message="Please enter your phone number.">
+                                <p class="help-block text-danger"></p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <textarea class="form-control" id="message" required="" placeholder="Your Message *" data-validation-required-message="Please enter a message.">Your Message *</textarea>
+                                <p class="help-block text-danger"></p>
+                            </div>
+                        </div>
+                        <div class="clearfix"></div>
+                        <div class="col-lg-12 text-center">
+                            <div id="success"></div>
+                            <button class="btn btn-xl" type="submit">Send Message</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div> -->
+    
+    </div>
+</section>
+
+
+  <!-- <div class="page BlackBox" id="order">
+    <div class="content container">
+      <div class="row">
+        <p class="col-md-8 col-md-offset-1">АКЦИЯ! Продолжаются пасхальные скидки.</p>
+        <p class="col-md-2">
+        <a class="btn btn-lg btn-default btn-block" href="#">Заказать!</a>
+        </p>
+      </div>row
+    </div>content container
+  </div> --><!-- mission page -->
+
+  <!-- <div class="page" id="testimonials">
+    <div class="container-fluid">
+      <h2>Testimonials</h2>
+      <div class="row">
+        <blockquote class="col-md-6 col-lg-3" id="janeh">
+          <div class="quote">
+            <span class="intro">During the summer, our rabbit, Tonto, began to have severe redness</span>
+            <span class="more"> and itching on his belly and feet. Through diagnostic testing, we learned that Tonto is severely allergic to over a dozens kinds of grass pollens. We've now been doing allergy injections for several months, and his itching and redness have nearly gone away. I'm very thankful to the veterinarians and staff at Wisdom for the excellent care Tonto received, and for nipping his allergies in the bud, so to speak.</span>
+            <span class="customer">Jane H.</span>
+          </div>
+        </blockquote>
+  
+        <blockquote class="col-md-6 col-lg-3" id="mcphersons">
+          <div class="quote">
+            <span class="intro">When Samantha, our Siamese cat, began sleeping all the time</span>
+            <span class="more">and urinating excessively, we brought her to see the specialists at Wisdom. After running a blood test, Dr. Winthrop confirmed what we all feared - Samantha was showing signs of diabetes. The doctor put us on a daily routine to provide Samantha insulin injections, and showed us how to administer the shots. We weren't sure we could do it, but the gang at Wisdom was very supportive and encouraging. Now, two years later, Samantha is still free from any complications of diabetes, and her blood sugar regularly tests normal. Thank you, Wisdom Pet Medicine!</span>
+            <span class="customer">The McPhersons</span>
+          </div>
+        </blockquote>
+  
+        <blockquote class="col-md-6 col-lg-3" id="johnb">
+          <div class="quote">
+            <span class="intro">The staff at Wisdom worked tirelessly to determine why our three-year old</span>
+            <span class="more">Golden Retriever, Roxie, started going into sudden kidney failure. They stabilized her and provided fluids until her kidneys were again functioning normally, but it was still a mystery as to what caused her health to decline so quickly. The vet noted our address on Roxie's chart, and asked if we lived on one of the orchards in the vicinity, and if Roxie had a habit of eating grapes off the vine. Our answer was "of course – she's a Retriever." That day we learned just how toxic grapes and raisins are to pets, and Roxie is no longer allowed to roam unattended in the orchard.</span>
+            <span class="customer">John B</span>
+          </div>
+        </blockquote>
+  
+        <blockquote class="col-md-6 col-lg-3" id="lorraines">
+          <div class="quote">
+            <span class="intro">Wisdom Pet Medicine is the only clinic around that will even</span>
+            <span class="more">book pet fish for appointments. When our 13-year old Comet goldfish, McAllister, turned from silvery white to an angry red, we called around, urgently trying to find a veterinarian who could help. Wisdom not only got us in the same day, but also was able to diagnose McAllister as having a severe case of septicemia. In order to kill the harmful bacteria in his blood, we had to use a dog antibiotic in his tank every day for a week, and in the end, McAllister was good as new. I still smile upon remembering Dr. Chase pulling out an old vet school textbook to calculate the correct antibiotic dose for a fish!</span>
+            <span class="customer">Lorraine S</span>
+          </div>
+        </blockquote>          
+      </div>
+    </div>container
+  </div> --><!-- testimonials page -->
+
+</div><!-- main -->
+
+<footer>
+  <div class="content container-fluid">
+    <div class="row">
+      <div class="col-sm-6">
+        <p><a href="tel:+74993918007"><span class="">+7 (499) 391-80-07</span></a> Москва</p>
+        <p><a href="tel:+78129817135"><span class="">+7 (812) 981-71-35</span></a> С-Петербург</p>    
+        <p>&copy; 2017 <a href="http://2dev.ru">2Dev.RU</a></p>    
+      </div><!-- col-sm-6 -->
+      <div class="col-sm-6">
+        <nav class="navbar navbar-default" role="navigation">
+          <ul class="nav navbar-nav navbar-right">
+            <li><a target="_blank" href="http://2dev.ru//work/info/">Портфолио</a></li>
+            <li><a target="_blank" href="http://2dev.ru">Услуги</a></li>
+            <li><a target="_blank" href="http://2dev.ru/templates/info/">Каталог Шаблонов</a></li>
+            <li><a target="_blank" href="http://2dev.ru/info/chavo/">Частые Вопросы</a></li>
+            <li><a target="_blank" href="http://2dev.ru//info/docs/">Документы</a></li>
+          </ul>
+        </nav> 
+        <div class="clearfix">&nbsp;</div>
+        <nav class="navbar navbar-default" role="navigation">
+          <ul class="nav navbar-nav navbar-right">
+            <li><a href="#featured">На&nbsp;верх&nbsp;⅀</a></li>
+          </ul>
+        </nav> 
+      </div><!-- col-sm-6 -->
+    </div><!-- row -->
+  </div><!-- content container -->
+</footer>
+
+<script src="js/jquery.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.fancybox.3.0.4.js"></script>
+<script src="js/myscript.js"></script>
+<script type="text/javascript"> 
+    $(document).ready(function() { 
+      $("#orderFormFrame").fancybox(); 
+      $(".project_list_item").fancybox(); 
+    }); 
+  </script>
+</body>
+</html>

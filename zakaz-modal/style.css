@@ -1,0 +1,16 @@
+#zakazModal p { padding: 0 0 20px 0; }
+#zakazModal .b-form-button.inprogress { background: #efefef; border-color: #999; }
+#zakazModal .spinner { width: 20px; height: 20px; display: none; float: right; margin: 3px 5px 0 0; background: url(images/20.gif); }
+#zakazModal .b-form-button.inprogress input[type=submit] { color: #999; }
+#zakazModal .report { display: none;}
+#zakazModal .report p { padding: 0px; }
+#zakazModal .report h2, #zakazModal .report h4 { color:#444 !important }
+#zakazModal .report p { padding: 0px; }
+#zakazModal .report.ok { background: none; }
+#zakazModal .report.error { background: none; }
+#zakazModal .report.error p { color: #BF0000; }
+#zakazModal .modal-header { border: none; text-align: center; }
+#zakazModal .modal-footer { display: none; text-align: center; border: none; }
+#zakazModal .form-submit { text-align: center; }
+#zakazModal .btn-submit { width: 150px }
+
